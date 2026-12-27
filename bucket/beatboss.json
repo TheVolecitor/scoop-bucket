@@ -1,0 +1,30 @@
+﻿{
+    "version": "2.1.0",
+    "description": "Open-source modular music player with In-App Discovery, HRIR 3D audio, and synced lyrics",
+    "homepage": "https://beatboss.thevolecitor.qzz.io/",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/TheVolecitor/BeatBoss/releases/download/2.1.0/BeatBoss-win64-2.1.0.exe",
+            "hash": "2adfd5b8598a065f5886d4764cc2f325aca8122e0ef6ea313a7fa81fb33f8ebd"
+        }
+    },
+    "innosetup": true,
+    "bin": "beatboss.exe",
+    "shortcuts": [
+        [
+            "beatboss.exe",
+            "BeatBoss"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/TheVolecitor/BeatBoss"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/TheVolecitor/BeatBoss/releases/download/$version/BeatBoss-win64-$version.exe"
+            }
+        }
+    }
+}
