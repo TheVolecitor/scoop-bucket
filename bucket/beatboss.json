@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/TheVolecitor/BeatBoss/releases/download/2.1.0/BeatBoss-win64-2.1.0.exe",
-            "hash": "2adfd5b8598a065f5886d4764cc2f325aca8122e0ef6ea313a7fa81fb33f8ebd"
+            "hash": "6df3d113d2630e3945ad33a5a73c11c22d8cab677903019abc298cf76d031157"
         }
     },
     "innosetup": true,
@@ -28,3 +28,4 @@
         }
     }
 }
+
